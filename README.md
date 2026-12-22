@@ -1,2 +1,15 @@
-# aws-portfolio
-AWS EC2 Practical Project – Launching an Ubuntu Server, Configuring Security Groups, Connecting via SSH using MobaXterm, Installing Apache, and Hosting a Portfolio Website.
+AWS EC2 Practical Project
+
+Project Overview
+
+This project demonstrates how to launch an AWS EC2 Ubuntu instance, configure security groups, connect to the server using MobaXterm, install Apache Web Server, and host a personal portfolio website.
+
+Technologies Used
+
+- Amazon Web Services (AWS)
+- Amazon EC2
+- Ubuntu Linux
+- MobaXterm
+- Apache Web Server
+- HTML
+- GitHub
