@@ -13,6 +13,8 @@ Technologies Used
 - Apache Web Server
 - HTML
 - GitHub
+
+
 1. Launch EC2 Instance
 
 Steps Performed
@@ -30,6 +32,8 @@ Steps Performed
 Result
 
 Successfully launched an Ubuntu EC2 instance on AWS.
+
+
 2. Security Group Configuration
 
 Inbound Rules
@@ -49,6 +53,8 @@ Steps Performed
 Result
 
 Successfully configured Security Group to allow SSH connection and public HTTP website access.
+
+
 3. SSH Connection Using MobaXterm
 
 Steps Performed
@@ -64,6 +70,8 @@ Steps Performed
 Result
 
 Successfully connected to the AWS EC2 Ubuntu server using SSH through MobaXterm.
+
+
 4. Linux Commands
 
 Commands Performed
@@ -95,6 +103,8 @@ hostname -I
 Result
 
 Successfully executed basic Linux commands on the Ubuntu EC2 instance.
+
+
 5. Apache Web Server Installation
 
 Commands Performed
@@ -120,6 +130,8 @@ Result
 Successfully installed and started Apache Web Server on the AWS EC2 Ubuntu instance.
 
 Apache service is running successfully.
+
+
 6. Website Hosting on AWS EC2
 
 Steps Performed
@@ -143,6 +155,8 @@ http://13.203.228.249
 Result
 
 Successfully hosted a personal portfolio website on an AWS EC2 Ubuntu server using Apache Web Server.
+
+
 7. Practical Screenshots
 
 The following screenshots demonstrate the practical work completed in this project.
@@ -157,3 +171,34 @@ The following screenshots demonstrate the practical work completed in this proje
 Result
 
 Screenshots provide visual proof of the AWS EC2 practical implementation.
+
+
+8. Project Documentation
+
+Project Summary
+
+In this project, I successfully:
+
+- Launched an Ubuntu EC2 instance on AWS.
+- Configured Security Groups.
+- Connected to EC2 using MobaXterm and SSH.
+- Executed Linux commands.
+- Installed and configured Apache Web Server.
+- Created a personal portfolio website using HTML.
+- Hosted the website on AWS EC2.
+- Verified the website using its Public IPv4 address.
+
+Skills Learned
+
+- AWS Cloud Computing
+- Amazon EC2
+- Ubuntu Linux
+- SSH Connection
+- Security Group Configuration
+- Apache Web Server
+- HTML Website Hosting
+- GitHub Documentation
+
+Conclusion
+
+This project helped me gain practical knowledge of AWS EC2, Linux server management, and website hosting.
